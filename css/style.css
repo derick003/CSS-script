@@ -1,0 +1,36 @@
+p{
+    color: red;
+}
+body{
+    background-color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0%;
+    padding: 40px;
+}
+.container{
+    background-color:white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: -5px 5px 400px 90px rgba(0,0,0,0.75);
+-webkit-box-shadow: -5px 5px 400px 90px rgba(0,0,0,0.75);
+-moz-box-shadow: -5px 5px 400px 90px rgba(0,0,0,0.75);
+margin-top: 200px;
+}
+.title{
+    font-size: 30px;
+    font-weight: bold;
+    color: aquamarine;
+    margin-bottom: 20px;
+    border-bottom: 3px solid crimson;
+    padding-bottom: 10px;
+}
+.content{
+    font-size: 10px;
+    color: bisque;
+    line-height: 1.8;
+    letter-spacing: 2px;
+    text-align: justify;
+}
+.content p{
+    margin-bottom: 15px;
+}
